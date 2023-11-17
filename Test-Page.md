@@ -1,4 +1,4 @@
-##### What is progs_dump? {#what-is-progs_dump}
+##### What is progs_dump?
 
 progs_dump is a development kit for id software’s Quake. Its purpose is to give mappers more creative options and “quality-of-life” improvements over the original “vanilla” version of the game. The _progs_dump _dev kit has dozens of unique and powerful features that are explained in this manual, in the FGDs and in the included sample maps.
 
